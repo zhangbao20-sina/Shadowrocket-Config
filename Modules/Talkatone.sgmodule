@@ -1,11 +1,10 @@
-#!url=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/Talkatone.sgmodule
-#!update-url=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/Talkatone.sgmodule
-#!name=Talkatone - Local
+#!name=Talkatone · Local
 #!desc=Talkatone 广告拦截｜个人维护版
 #!author=zhangbao20-sina
 #!homepage=https://github.com/zhangbao20-sina/Shadowrocket-Config
-#!version=2026.09.22
-
+#!url=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/Talkatone.sgmodule
+#!update-url=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/Talkatone.sgmodule
+#!version=2026.12.18
 # 个人维护适配版本
 # 设计目标：
 # - 模块只负责较明确的广告 / 竞价 / 展示类请求拦截
