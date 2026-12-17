@@ -12,14 +12,16 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build Rules/direct.list
         run: python3 tools/build-direct.py
+      - name: Sync AWAvenue mirror
+        run: python3 tools/sync-awavenue.py
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Rules/direct.list
+          git add Rules/direct.list Rules/awavenue-ads.list Modules/ThirdParty/AWAvenue-Ads-Rule-Shadowrocket.module
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "chore: update direct rule-set $(date -u +%F)"
+            git commit -m "chore: update direct rule-set and AWAvenue mirror $(date -u +%F)"
             git push
           fi
