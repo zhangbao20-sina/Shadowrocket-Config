@@ -31,6 +31,40 @@
 </tbody>
 </table>
 
+## 🗂️ 模块与规则集索引
+
+### 自有模块（Modules/）
+
+| 中文名 | 文件 | 用途 |
+|---|---|---|
+| 红果短剧 & 番茄小说 · Local | `Modules/HongGuo-Local.sgmodule` | 红果/番茄广告素材拦截，配合秋风规则 |
+| 高德地图 · Local | `Modules/Amap-Local.sgmodule` | 高德开屏去广告（需 MITM） |
+| 闲鱼 · Local | `Modules/Xianyu-Local.sgmodule` | 闲鱼开屏与信息流广告过滤（需 MITM） |
+| 米家开屏 · Local | `Modules/Mijia-Splash.sgmodule` | 米家仅去开屏（需 MITM，与源模块版二选一） |
+| Talkatone · Local | `Modules/Talkatone.sgmodule` | Talkatone 广告拦截 |
+| YouTube 去广告 · Local | `Modules/YouTubeNoAds.sgmodule` | YouTube / Music 去广告与增强（需 MITM） |
+
+### 第三方镜像模块（Modules/ThirdParty/）
+
+| 中文名 | 文件 | 上游 |
+|---|---|---|
+| 秋风去广告（AWAvenue Ads Rule） | `Modules/ThirdParty/AWAvenue-Ads-Rule-Shadowrocket.module` | TG-Twilight/AWAvenue-Ads-Rule，每日自动同步 |
+| 番茄小说 | `Modules/ThirdParty/FanQieNovel.sgmodule` | fmz200/wool_scripts |
+| 七猫小说 | `Modules/ThirdParty/QiMaoNovel.sgmodule` | fmz200/wool_scripts |
+| 米家 · 源模块版 | `Modules/ThirdParty/Mijia.sgmodule` | fmz200/wool_scripts（与自有版二选一） |
+| 开屏去广告 | `Modules/ThirdParty/StartupAds.sgmodule` | blackmatrix7/ios_rule_script |
+
+### 规则集（Rules/，每日凌晨 5 点自动构建）
+
+| 文件 | 用途 |
+|---|---|
+| `Rules/direct.list` | 自建大陆直连集（Loyalsoldier 上游 + 自定义清单合并去重），主配置引用 |
+| `Rules/awavenue-ads.list` | 秋风广告规则集镜像，主配置引用 |
+| `Rules/custom-direct.list` | 手动验证的直连域名，漏直连时往这里加 |
+| `Rules/exclude.list` | 构建时排除的规则 |
+
+Raw 地址格式：`https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/<文件路径>`
+
 ## 🧩 可安装内容
 
 ### 📦 完整配置
