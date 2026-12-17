@@ -28,6 +28,7 @@
 <tr><td align="center" valign="middle" width="40"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/94/6c/10946c03-0307-c6ec-d7dc-c3ee6c7dbbaf/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg" width="32" height="32" alt="闲鱼 图标"></td><td valign="middle"><strong>闲鱼</strong></td><td align="center" valign="middle" width="104"><a href="https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket%3A%2F%2Finstall%3Fmodule%3Dhttps%3A%2F%2Fraw.githubusercontent.com%2Fzhangbao20-sina%2FShadowrocket-Config%2Fmain%2FModules%2FXianyu-Local.sgmodule"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85-D4A800?style=flat-square" width="90" height="24" alt="一键安装"></a></td></tr>
 <tr><td align="center" valign="middle" width="40"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/0d/b7/3d0db700-cb0f-62e2-aa78-6e7a7341cba2/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg" width="32" height="32" alt="高德地图 图标"></td><td valign="middle"><strong>高德地图</strong></td><td align="center" valign="middle" width="104"><a href="https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket%3A%2F%2Finstall%3Fmodule%3Dhttps%3A%2F%2Fraw.githubusercontent.com%2Fzhangbao20-sina%2FShadowrocket-Config%2Fmain%2FModules%2FAmap-Local.sgmodule"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85-1677FF?style=flat-square" width="90" height="24" alt="一键安装"></a></td></tr>
 <tr><td align="center" valign="middle" width="40"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/28/c4/e328c4ce-6fb1-2cf9-39b9-3e93b61997b3/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png/100x100bb.jpg" width="32" height="32" alt="米家 图标"></td><td valign="middle"><strong>米家</strong></td><td align="center" valign="middle" width="104"><a href="https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket%3A%2F%2Finstall%3Fmodule%3Dhttps%3A%2F%2Fraw.githubusercontent.com%2Fzhangbao20-sina%2FShadowrocket-Config%2Fmain%2FModules%2FMijia-Splash.sgmodule"><img src="https://img.shields.io/badge/%E4%BB%85%E5%8E%BB%E5%BC%80%E5%B1%8F-00BFA5?style=flat-square" width="90" height="24" alt="仅去开屏"></a><br><a href="https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket%3A%2F%2Finstall%3Fmodule%3Dhttps%3A%2F%2Fraw.githubusercontent.com%2Fzhangbao20-sina%2FShadowrocket-Config%2Fmain%2FModules%2FThirdParty%2FMijia.sgmodule"><img src="https://img.shields.io/badge/%E6%BA%90%E6%A8%A1%E5%9D%97%E7%89%88-00BFA5?style=flat-square" width="90" height="24" alt="源模块版"></a></td></tr>
+<tr><td align="center" valign="middle" width="40">🍂</td><td valign="middle"><strong>秋风去广告</strong></td><td align="center" valign="middle" width="104"><a href="https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket%3A%2F%2Finstall%3Fmodule%3Dhttps%3A%2F%2Fraw.githubusercontent.com%2Fzhangbao20-sina%2FShadowrocket-Config%2Fmain%2FModules%2FThirdParty%2FAWAvenue-Ads-Rule-Shadowrocket.module"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85-D97706?style=flat-square" width="90" height="24" alt="一键安装"></a></td></tr>
 </tbody>
 </table>
 
@@ -277,6 +278,45 @@ shadowrocket://install?module=https://raw.githubusercontent.com/zhangbao20-sina/
 ```
 
 **当前测试重点**：广告拦截与视频播放是否正常。
+
+</details>
+
+---
+
+### 🍂 秋风去广告 AWAvenue
+
+秋风广告规则（TG-Twilight/AWAvenue-Ads-Rule）的本地镜像，每日凌晨自动同步上游。主配置已通过 `Rules/awavenue-ads.list` 引用同一套规则，装了完整配置的无需再单独安装本模块，二选一即可。
+
+[![安装 秋风去广告](https://img.shields.io/badge/打开_Shadowrocket-安装_秋风去广告-D97706?style=for-the-badge)](https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket%3A%2F%2Finstall%3Fmodule%3Dhttps%3A%2F%2Fraw.githubusercontent.com%2Fzhangbao20-sina%2FShadowrocket-Config%2Fmain%2FModules%2FThirdParty%2FAWAvenue-Ads-Rule-Shadowrocket.module)
+
+<details>
+<summary><strong>查看 Raw 地址、Scheme 与维护说明</strong></summary>
+
+**Raw**
+
+```text
+https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/ThirdParty/AWAvenue-Ads-Rule-Shadowrocket.module
+```
+
+**Shadowrocket URL Scheme**
+
+```text
+shadowrocket://install?module=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/ThirdParty/AWAvenue-Ads-Rule-Shadowrocket.module
+```
+
+上游项目 TG-Twilight/AWAvenue-Ads-Rule，GPL-3.0，保留原作者与许可信息。  
+本地镜像由每日工作流自动同步，同步脚本为 `tools/sync-awavenue.py`。
+
+**远程更新**
+
+在 Shadowrocket 中更新已安装的该模块，固定更新地址如下：
+
+```text
+#!url=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/ThirdParty/AWAvenue-Ads-Rule-Shadowrocket.module
+#!update-url=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/ThirdParty/AWAvenue-Ads-Rule-Shadowrocket.module
+```
+
+**当前测试重点**：广告拦截是否正常、与红果等模块是否冲突。
 
 </details>
 
