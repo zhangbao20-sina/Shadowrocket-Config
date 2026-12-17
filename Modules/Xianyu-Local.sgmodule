@@ -1,9 +1,10 @@
-#!name=闲鱼去广告
+#!name=闲鱼 · Local
 #!desc=开屏广告与明确标记的商品信息流广告过滤（已补全 QUIC 回退与纯广告接口）。需启用 HTTPS 解密并信任本机证书。
 #!author=zhangbao20-sina（基于 fmz200/wool_scripts 适配）
 #!homepage=https://github.com/zhangbao20-sina/Shadowrocket-Config
 #!url=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/Xianyu-Local.sgmodule
 #!update-url=https://raw.githubusercontent.com/zhangbao20-sina/Shadowrocket-Config/main/Modules/Xianyu-Local.sgmodule
+#!version=2026.12.18
 
 # 参考：fmz200/wool_scripts，GPL-3.0；修改范围见 THIRD_PARTY_NOTICES.md
 # 不改变业务分流，不清空正常推荐、搜索热词、频道菜单或个人主页。
