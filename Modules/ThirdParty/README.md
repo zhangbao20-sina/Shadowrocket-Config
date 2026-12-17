@@ -8,6 +8,7 @@
 | `StartupAds.sgmodule` | blackmatrix7/ios_rule_script | GPL-2.0 | 保留模块规则；仅把 `startup.js` 的 script-path 改为本仓库镜像 |
 | `FanQieNovel.sgmodule` | fmz200/wool_scripts | GPL-3.0 | 保留规则，增加本仓库更新地址 |
 | `QiMaoNovel.sgmodule` | fmz200/wool_scripts | GPL-3.0 | 保留规则，增加本仓库更新地址 |
+| `Mijia.sgmodule` | fmz200/wool_scripts | GPL-3.0 | 保留规则，增加本仓库更新地址；与自有 Mijia-Splash 二选一 |
 
 ## Shadowrocket Raw 地址
 
