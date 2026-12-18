@@ -1,0 +1,16 @@
+# 自定义 AI 域名补漏（上游 v2fly category-ai-!cn 未收录的）
+# 一行一个域名，构建时自动并入 Rules/ai.list
+muse.ai
+meta.ai
+ai.meta.com
+suno.com
+runwayml.com
+stability.ai
+replit.com
+v0.dev
+lovable.dev
+gamma.app
+notion.so
+character.ai
+tabnine.com
+sourcegraph.com
