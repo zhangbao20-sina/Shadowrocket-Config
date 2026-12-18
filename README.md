@@ -61,6 +61,9 @@
 |---|---|
 | `Rules/direct.list` | 自建大陆直连集（Loyalsoldier 上游 + 自定义清单合并去重），主配置引用 |
 | `Rules/awavenue-ads.list` | 秋风广告规则集镜像，主配置引用 |
+| `Rules/lan.list` | 局域网直连集（blackmatrix7 Lan 镜像，每日 05:00 自动同步），主配置引用 |
+| `Rules/cncidr.list` | 大陆 IP 段直连集（Loyalsoldier cncidr 镜像，每日 05:00 自动同步），主配置引用 |
+| `Rules/proxy.list` | 海外代理集（Loyalsoldier proxy 镜像，每日 05:00 自动同步，替代已停更的 blackmatrix7 Proxy），主配置引用 |
 | `Rules/custom-direct.list` | 手动验证的直连域名，漏直连时往这里加 |
 | `Rules/exclude.list` | 构建时排除的规则 |
 
