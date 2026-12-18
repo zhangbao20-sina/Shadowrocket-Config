@@ -3,7 +3,9 @@
 import pathlib, urllib.request, datetime
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/"
-CUSTOM = ["muse.ai", "meta.ai", "ai.meta.com"]
+CUSTOM_FILE = ROOT / "Rules/custom-ai.list"
+CUSTOM = [l.strip() for l in CUSTOM_FILE.read_text(encoding="utf-8").splitlines()
+          if l.strip() and not l.strip().startswith("#")] if CUSTOM_FILE.exists() else []
 seen_files, domains = set(), set()
 def fetch(name):
     req = urllib.request.Request(BASE + name, headers={"User-Agent": "shadowrocket-config-sync"})
