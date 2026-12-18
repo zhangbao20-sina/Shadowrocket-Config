@@ -1,5 +1,5 @@
-# AI rule-set built 2026-12-18 15:31 CST from v2fly category-ai-!cn + custom (muse.ai etc.)
-# total 241
+# AI rule-set built 2026-12-18 16:11 CST from v2fly category-ai-!cn + custom (muse.ai etc.)
+# total 252
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
@@ -34,6 +34,7 @@ DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -110,6 +111,7 @@ DOMAIN-SUFFIX,envatousercontent.com
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
@@ -147,6 +149,7 @@ DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
@@ -170,6 +173,7 @@ DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN-SUFFIX,notegpt.io
+DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,nousresearch.com
 DOMAIN-SUFFIX,novelai.net
 DOMAIN,o1158394.ingest.us.sentry.io
@@ -215,15 +219,21 @@ DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,spicywriter.com
+DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,tabbit.ai
+DOMAIN-SUFFIX,tabnine.com
 DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,tapnow.ai
 DOMAIN-SUFFIX,themeforest.net
@@ -232,6 +242,7 @@ DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,undetectable.ai
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
