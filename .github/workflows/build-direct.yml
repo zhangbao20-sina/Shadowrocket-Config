@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build Rules/direct.list
-        run: python3 tools/build-direct.py
+        run: python3 tools/build-direct.py && python3 tools/build-ai.py
       - name: Sync mirrors (AWAvenue, Lan, cncidr, proxy)
         run: python3 tools/sync-awavenue.py
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Rules/direct.list Rules/awavenue-ads.list Rules/lan.list Rules/cncidr.list Rules/proxy.list Modules/ThirdParty/AWAvenue-Ads-Rule-Shadowrocket.module
+          git add Rules/direct.list Rules/awavenue-ads.list Rules/lan.list Rules/cncidr.list Rules/proxy.list Rules/ai.list Modules/ThirdParty/AWAvenue-Ads-Rule-Shadowrocket.module
           if git diff --cached --quiet; then
             echo "No changes"
           else
