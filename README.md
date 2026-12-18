@@ -64,6 +64,8 @@
 | `Rules/lan.list` | 局域网直连集（blackmatrix7 Lan 镜像，每日 05:00 自动同步），主配置引用 |
 | `Rules/cncidr.list` | 大陆 IP 段直连集（Loyalsoldier cncidr 镜像，每日 05:00 自动同步），主配置引用 |
 | `Rules/proxy.list` | 海外代理集（Loyalsoldier proxy 镜像，每日 05:00 自动同步，替代已停更的 blackmatrix7 Proxy），主配置引用 |
+| `Rules/ai.list` | AI 规则集（v2fly category-ai-!cn + 自定义清单合并，每日 05:00 自动构建，含 Muse/ChatGPT/Claude），主配置 AI_NODE 引用 |
+| `Rules/custom-ai.list` | 自定义 AI 域名补漏清单（muse.ai、Suno、Runway 等），构建时并入 ai.list |
 | `Rules/custom-direct.list` | 手动验证的直连域名，漏直连时往这里加 |
 | `Rules/exclude.list` | 构建时排除的规则 |
 
