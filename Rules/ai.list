@@ -1,5 +1,5 @@
-# AI rule-set built 2026-12-19 07:57 CST from v2fly category-ai-!cn + custom (muse.ai etc.)
-# total 252
+# AI rule-set built 2026-12-20 07:37 CST from v2fly category-ai-!cn + custom (muse.ai etc.)
+# total 257
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
@@ -32,6 +32,7 @@ DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,bolt.new
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,character.ai
@@ -149,7 +150,9 @@ DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
@@ -230,6 +233,7 @@ DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,tabbit.ai
@@ -242,6 +246,7 @@ DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,undetectable.ai
+DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com

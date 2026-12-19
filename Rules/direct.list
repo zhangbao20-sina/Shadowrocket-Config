@@ -1,8 +1,8 @@
 # Colin direct rule-set for Shadowrocket
-# Built: 2026-12-19 07:57 CST
-# Upstream: Loyalsoldier/surge-rules direct (108294 rules)
+# Built: 2026-12-20 07:37 CST
+# Upstream: Loyalsoldier/surge-rules direct (108295 rules)
 # Custom: 8 rules, Excluded: 0 rules
-# Total: 108297 rules
+# Total: 108298 rules
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,ads3-normal-hl.zijieapi.com
@@ -33091,6 +33091,7 @@ DOMAIN-SUFFIX,flaredup.com
 DOMAIN-SUFFIX,flash8.net
 DOMAIN-SUFFIX,flash8f.com
 DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flashgame163.com
 DOMAIN-SUFFIX,flashgene.com
 DOMAIN-SUFFIX,flashkrypton.com
