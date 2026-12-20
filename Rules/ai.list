@@ -1,5 +1,5 @@
-# AI rule-set built 2026-12-20 07:37 CST from v2fly category-ai-!cn + custom (muse.ai etc.)
-# total 257
+# AI rule-set built 2026-12-21 07:58 CST from v2fly category-ai-!cn + custom (muse.ai etc.)
+# total 258
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
@@ -143,6 +143,7 @@ DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
